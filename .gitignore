@@ -1,3 +1,12 @@
 # Python
 __pycache__/
 venv/
+
+# OSX
+.DS_Store
+
+# Jetbrains
+.idea/
+
+# DuckDB
+**/*.db
